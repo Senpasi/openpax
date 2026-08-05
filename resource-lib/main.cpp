@@ -20,8 +20,8 @@ int main(int argc, char **argv) {
 	screen = SDL_SetVideoMode(screenRc.w, screenRc.h, 8, SDL_HWSURFACE|SDL_DOUBLEBUF);
 	
 	// load resources
-	Resource *universeImages = new Resource("../paxdata/images/Universe.img");	
-	Resource *paxPalettes = new Resource("../paxdata/data/PalData");
+	Resource *universeImages = new Resource("../paxdata/Image/Universe.img");
+	Resource *paxPalettes = new Resource("../paxdata/Data/PalData");
 	
 	// pick a random one
 	ImageResourceObject *imageObject = (ImageResourceObject*)universeImages->getObjectByIndex(atoi(argv[1]));
